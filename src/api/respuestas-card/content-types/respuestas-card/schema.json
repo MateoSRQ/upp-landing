@@ -1,0 +1,21 @@
+{
+  "kind": "collectionType",
+  "collectionName": "respuestas_cards",
+  "info": {
+    "singularName": "respuestas-card",
+    "pluralName": "respuestas-cards",
+    "displayName": "respuestasCards"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "pregunta": {
+      "type": "string"
+    },
+    "respuesta": {
+      "type": "text"
+    }
+  }
+}

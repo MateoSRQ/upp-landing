@@ -1,0 +1,27 @@
+{
+  "kind": "singleType",
+  "collectionName": "contactos",
+  "info": {
+    "singularName": "contacto",
+    "pluralName": "contactos",
+    "displayName": "contacto"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "correo1": {
+      "type": "string"
+    },
+    "whatsapp1": {
+      "type": "string"
+    },
+    "correo2": {
+      "type": "string"
+    },
+    "whatsapp2": {
+      "type": "string"
+    }
+  }
+}

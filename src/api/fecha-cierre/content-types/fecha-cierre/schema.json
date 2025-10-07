@@ -1,0 +1,18 @@
+{
+  "kind": "singleType",
+  "collectionName": "fecha_cierres",
+  "info": {
+    "singularName": "fecha-cierre",
+    "pluralName": "fecha-cierres",
+    "displayName": "fechaCierre"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "textoCierre": {
+      "type": "string"
+    }
+  }
+}
